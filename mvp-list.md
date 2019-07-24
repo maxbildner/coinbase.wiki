@@ -22,4 +22,4 @@ This web application is inspired by Coinbase, a digital currency brokerage excha
 6. **Watchlist (08/06/2019, 1 day)**
    * search by name for any of the top 1000+ cryptocurrencies (market cap)
    * can sort results by name, price, %change, market cap
-7. Production README (08/07/2019, 0.5 days)
+7. **Production README (08/07/2019, 0.5 days)**
