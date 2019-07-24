@@ -23,6 +23,6 @@
 | market_cap         | float     | null: false, indexed     |
 | circulating_supply | float     | null: false              |
 | description        | string    | null: false, unique      |
-***
 
+***
 
