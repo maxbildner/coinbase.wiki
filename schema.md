@@ -15,6 +15,7 @@
 ***
 
 **Cryptocurrencies Table**
+
 | column name        | data type | details                  |
 |--------------------|-----------|--------------------------|
 | id                 | integer   | null: false, primary key |
@@ -23,6 +24,22 @@
 | market_cap         | float     | null: false, indexed     |
 | circulating_supply | float     | null: false              |
 | description        | string    | null: false, unique      |
+| created_at         | datetime  | null: false              |
+| updated_at         | datetime  | null: false              |
 
 ***
+
+**Transactions Table**
+
+| column name       | data type | details                  |
+|-------------------|-----------|--------------------------|
+| id                | integer   | null: false, primary key |
+| user_id           | integer   | null: false, foreign key |
+| cryptocurrency_id | integer   | null: false, foreign key |
+| date              | date      | null: false              |
+| purchase_price    | float     | null: false              |
+| purchase_quantity | float     | null: false              |
+| created_at        | datetime  | null: false              |
+| updated_at        | datetime  | null: false              |
+
 
