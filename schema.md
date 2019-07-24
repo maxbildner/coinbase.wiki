@@ -27,6 +27,8 @@
 | created_at         | datetime  | null: false              |
 | updated_at         | datetime  | null: false              |
 
+Prices and possibly other descriptive data will not be stored in the database- will make api request 
+
 ***
 
 **Transactions Table**
@@ -42,4 +44,14 @@
 | created_at        | datetime  | null: false              |
 | updated_at        | datetime  | null: false              |
 
+
+**Wathlist Table**
+
+| column name       | data type | details                  |
+|-------------------|-----------|--------------------------|
+| id                | integer   | null: false, primary key |
+| user_id           | integer   | null: false, foreign key |
+| cryptocurrency_id | integer   | null: false, foreign key |
+| created_at        | datetime  | null: false              |
+| updated_at        | datetime  | null: false              |
 
