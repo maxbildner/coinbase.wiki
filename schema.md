@@ -12,6 +12,7 @@
 | session_token   | string    | null: false, indexed, unique |
 | created_at      | datetime  | null: false                  |
 | updated_at      | datetime  | null: false                  |
+
 ***
 
 **Cryptocurrencies Table**
@@ -44,6 +45,7 @@ Prices and possibly other descriptive data will not be stored in the database- w
 | created_at        | datetime  | null: false              |
 | updated_at        | datetime  | null: false              |
 
+***
 
 **Wathlist Table**
 
