@@ -1,7 +1,7 @@
 # Sample State
 
 ```
-state = {
+store.getState() = {
     entities: {
         users: {
             1: {
