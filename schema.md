@@ -1,2 +1,2 @@
 # Database Schema
-![Schema Diagram](https://github.com/maxbildner/coinbase/wiki/schema)
+![Schema Diagram](https://raw.githubusercontent.com/wiki/maxbildner/coinbase/schema.png)
